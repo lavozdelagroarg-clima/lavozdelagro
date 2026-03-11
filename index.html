@@ -44,6 +44,12 @@
         .hero-text { flex: 1.2; }
         .hero-image { flex: 0.8; text-align: center; } 
         
+        /* DIFERENCIADOR EXCLUSIVO */
+        .diferenciador-exclusivo { background: #e8f5e9; border: 2px solid var(--lime-green); padding: 25px; border-radius: 12px; margin-bottom: 30px; position: relative; box-shadow: 0 8px 15px rgba(76, 175, 80, 0.15); }
+        .badge-unico { position: absolute; top: -15px; left: 20px; background: var(--agro-green); color: white; padding: 5px 15px; border-radius: 20px; font-weight: bold; font-size: 0.9rem; letter-spacing: 1px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        .diferenciador-exclusivo h3 { color: var(--agro-green); font-size: 1.5rem; margin-top: 5px; margin-bottom: 10px; }
+        .diferenciador-exclusivo p { margin: 0; color: #333; font-size: 1.1rem; }
+
         /* CAJA DE DIFERENCIACIÓN (EL GANCHO) */
         .hook-box { background: var(--white); padding: 25px; border-radius: 15px; border-left: 6px solid var(--gold); box-shadow: 0 10px 20px rgba(0,0,0,0.05); margin-bottom: 30px; }
         .hook-box h3 { color: var(--danger); font-size: 1.3rem; margin-bottom: 15px; text-transform: uppercase; }
@@ -76,24 +82,23 @@
 
         /* --- PLANES DE SUSCRIPCIÓN --- */
         #planes { padding: 80px 0; background: var(--light-bg); }
-        .planes-wrapper { display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
-        .plan-card { background: var(--white); padding: 40px 30px; border-radius: 20px; flex: 1; min-width: 280px; max-width: 350px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.08); position: relative; display: flex; flex-direction: column; }
+        .planes-wrapper { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
+        .plan-card { background: var(--white); padding: 40px 30px; border-radius: 20px; flex: 1; min-width: 300px; max-width: 450px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.08); position: relative; display: flex; flex-direction: column; }
         .plan-card.destacado { border: 2px solid var(--lime-green); box-shadow: 0 15px 40px rgba(76, 175, 80, 0.2); transform: scale(1.03); }
-        .etiqueta-destacado { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--lime-green); color: white; padding: 5px 15px; border-radius: 20px; font-weight: bold; font-size: 0.9rem; }
-        .plan-card h3 { font-size: 1.8rem; color: var(--dark-text); margin-bottom: 10px; }
-        .precio { font-size: 2.5rem; font-weight: 900; color: var(--agro-green); margin-bottom: 20px; }
-        .precio span { font-size: 1rem; color: #666; font-weight: normal; }
+        .etiqueta-destacado { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--lime-green); color: white; padding: 5px 20px; border-radius: 20px; font-weight: bold; font-size: 1rem; }
+        .plan-card h3 { font-size: 2rem; color: var(--dark-text); margin-bottom: 10px; }
+        .precio { font-size: 2.8rem; font-weight: 900; color: var(--agro-green); margin-bottom: 20px; }
+        .precio span { font-size: 1.1rem; color: #666; font-weight: normal; }
         .plan-features { list-style: none; padding: 0; margin: 0 0 30px 0; text-align: left; flex-grow: 1; }
-        .plan-features li { margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #eee; display: flex; align-items: flex-start; gap: 10px; }
-        .aviso-lotes { font-size: 0.85rem; color: #666; background: #f0f8ff; padding: 10px; border-radius: 8px; margin-bottom: 25px; border-left: 3px solid #2196F3; text-align: left;}
+        .plan-features li { margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #eee; display: flex; align-items: flex-start; gap: 10px; font-size: 1.05rem; }
+        .aviso-lotes { font-size: 1rem; color: #1A4D2E; background: #e0f2f1; padding: 15px; border-radius: 8px; margin-top: auto; margin-bottom: 25px; border-left: 4px solid var(--lime-green); text-align: left; font-weight: 600; }
 
-        /* --- MEDIOS DE PAGO --- */
-        #pago { padding: 60px 0; background: var(--white); text-align: center; }
-        .caja-pago { max-width: 420px; margin: 0 auto; background: var(--white); color: var(--dark-text); padding: 30px; border-radius: 12px; box-shadow: 0 8px 25px rgba(0,0,0,0.06); border: 1px solid #eaeaea; border-top: 5px solid #009EE3; }
-        .caja-pago h3 { font-size: 1.4rem; margin-bottom: 15px; color: #009EE3; display: flex; align-items: center; justify-content: center; gap: 10px; }
-        .datos-banco { background: var(--light-bg); padding: 18px; border-radius: 8px; text-align: left; font-size: 1rem; color: #555; border: 1px solid #eee; margin-top: 15px;}
-        .datos-banco strong { color: var(--dark-text); }
-        
+        /* --- SECCIÓN BENEFICIOS/ATRIBUTOS --- */
+        #beneficios { padding: 60px 0; background: var(--agro-green); color: var(--white); text-align: center; }
+        #beneficios h2 { color: var(--gold); margin-bottom: 20px; }
+        .beneficios-caja { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; max-width: 800px; margin: 0 auto; border: 1px solid rgba(255,255,255,0.2); box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+        .beneficios-caja p { font-size: 1.15rem; margin-bottom: 15px; line-height: 1.6; }
+
         footer { background: #222; color: #aaa; padding: 30px 0; text-align: center; font-size: 0.9rem; }
 
         @media (max-width: 768px) { 
@@ -102,6 +107,7 @@
             .plan-card.destacado { transform: scale(1); }
             .logo img { height: 70px; }
             .logo { font-size: 1.4rem; }
+            .diferenciador-exclusivo h3 { font-size: 1.3rem; }
         }
     </style>
 </head>
@@ -121,6 +127,12 @@
         <div class="container hero-content">
             <div class="hero-text">
                 <h1>El Semáforo Climático para tu Campo 🚜🌤️</h1>
+                
+                <div class="diferenciador-exclusivo">
+                    <span class="badge-unico">⭐ ÚNICOS EN EL MERCADO</span>
+                    <h3>El clima EXACTO de tu lote, no del pueblo vecino.</h3>
+                    <p>Olvidate de los reportes generales. Nuestro diferencial absoluto es que te brindamos el agroclima de tu ubicación específica. Nos mandás tu <strong>Pin de Ubicación por WhatsApp</strong> y recibís la data precisa y validada de ese metro cuadrado en el acto.</p>
+                </div>
                 
                 <div class="hook-box">
                     <h3>❌ Otros servicios solo te dan una proyección climática y te dejan a ciegas en el lote.</h3>
@@ -231,63 +243,45 @@
     <section id="planes">
         <div class="container">
             <h2>Elegí el Plan para tu Equipo 💼</h2>
-            <p class="text-center">Soluciones a medida para el productor individual y para el contratista en constante movimiento.</p>
+            <p class="text-center">Soluciones a medida con precisión satelital para tu lote.</p>
             
             <div class="planes-wrapper">
+                
                 <div class="plan-card">
-                    <h3>Plan Estándar</h3>
+                    <h3>Plan Súper</h3>
                     <div class="precio">$15.000<span>/mes</span></div>
                     <ul class="plan-features">
-                        <li>✅ <b>1 Proyección</b> a 3 días.</li>
-                        <li>✅ <b>2 Pines de ubicación</b> en tiempo real.</li>
-                        <li>✅ Reportes con Audio + Infografía.</li>
-                        <li>✅ Ideal para un campo fijo.</li>
+                        <li>✅ <b>Por Semana:</b> 2 Proyecciones (de 3 días c/u) y 4 Pines de ubicación en tiempo real.</li>
+                        <li>✅ <b>Total al Mes:</b> 8 Proyecciones y 16 Pines de ubicación.</li>
+                        <li>✅ Reportes completos con Audio + Infografía detallada.</li>
                     </ul>
-                    <a href="https://wa.me/5492346577908?text=Hola,%20quiero%20contratar%20el%20Plan%20Est%C3%A1ndar" class="btn" style="width: 100%; box-sizing: border-box;">Contratar Estándar</a>
+                    <div class="aviso-lotes">🚜 <b>FLEXIBILIDAD TOTAL:</b> Podés usar tus proyecciones y pines de ubicación en <u>cualquier lote</u> que necesites.</div>
+                    <a href="https://wa.me/5492346577908?text=Hola,%20quiero%20contratar%20el%20Plan%20S%C3%BAper%20de%2015.000" class="btn" style="width: 100%; box-sizing: border-box;">Contratar Súper</a>
                 </div>
 
                 <div class="plan-card destacado">
-                    <div class="etiqueta-destacado">EL MÁS ELEGIDO ⭐️</div>
-                    <h3>Plan Súper</h3>
+                    <div class="etiqueta-destacado">EL MÁS COMPLETO ⭐️</div>
+                    <h3>Plan Premium</h3>
                     <div class="precio">$25.000<span>/mes</span></div>
-                    <div class="aviso-lotes">🚜 <b>Permite usar proyecciones y pines en diferentes lotes/campos.</b></div>
                     <ul class="plan-features">
-                        <li>✅ <b>2 Proyecciones</b> a 3 días c/u.</li>
-                        <li>✅ <b>4 Pines de ubicación</b> en tiempo real.</li>
-                        <li>✅ Reportes con Audio + Infografía.</li>
-                        <li>✅ Ideal para contratistas.</li>
+                        <li>✅ <b>Por Semana:</b> 3 Proyecciones (de 3 días c/u) y 6 Pines de ubicación en tiempo real.</li>
+                        <li>✅ <b>Total al Mes:</b> 12 Proyecciones y 24 Pines de ubicación.</li>
+                        <li>✅ Reportes completos con Audio + Infografía detallada.</li>
                     </ul>
-                    <a href="https://wa.me/5492346577908?text=Hola,%20quiero%20contratar%20el%20Plan%20S%C3%BAper" class="btn btn-whatsapp" style="width: 100%; box-sizing: border-box;">Contratar Súper</a>
+                    <div class="aviso-lotes">🚜 <b>FLEXIBILIDAD TOTAL:</b> Podés usar tus proyecciones y pines de ubicación en <u>cualquier lote</u> que necesites.</div>
+                    <a href="https://wa.me/5492346577908?text=Hola,%20quiero%20contratar%20el%20Plan%20Premium%20de%2025.000" class="btn btn-whatsapp" style="width: 100%; box-sizing: border-box;">Contratar Premium</a>
                 </div>
 
-                <div class="plan-card">
-                    <h3>Plan Premium</h3>
-                    <div class="precio">$35.000<span>/mes</span></div>
-                    <div class="aviso-lotes">🚜 <b>Permite usar proyecciones y pines en diferentes lotes/campos.</b></div>
-                    <ul class="plan-features">
-                        <li>✅ <b>3 Proyecciones</b> a 3 días c/u.</li>
-                        <li>✅ <b>6 Pines de ubicación</b> en tiempo real.</li>
-                        <li>✅ Reportes con Audio + Infografía.</li>
-                        <li>✅ Máxima cobertura logística.</li>
-                    </ul>
-                    <a href="https://wa.me/5492346577908?text=Hola,%20quiero%20contratar%20el%20Plan%20Premium" class="btn" style="width: 100%; box-sizing: border-box; background: var(--dark-text);">Contratar Premium</a>
-                </div>
             </div>
         </div>
     </section>
 
-    <section id="pago">
+    <section id="beneficios">
         <div class="container">
-            <div class="caja-pago">
-                <h3>💳 Medio de Pago Oficial</h3>
-                <p style="font-size: 0.95rem; margin-bottom: 10px;">Aboná tu mensualidad de forma rápida por transferencia bancaria.</p>
-                <div class="datos-banco">
-                    <p style="margin: 5px 0;"><strong>Mercado Pago</strong></p>
-                    <p style="margin: 5px 0;"><strong>Titular:</strong> SEBASTIAN LAPHITZBORDE</p>
-                    <p style="margin: 5px 0;"><strong>Alias:</strong> lavozdelagro</p>
-                    <p style="margin: 5px 0;"><strong>CVU:</strong> 0000003100012236093334</p>
-                </div>
-                <p style="font-size: 0.85rem; color: #777; margin-top: 15px;">Una vez transferido, envianos el comprobante al WhatsApp para cargar tus créditos al instante.</p>
+            <div class="beneficios-caja">
+                <h2>📲 Simple, rápido y directo en tu bolsillo</h2>
+                <p>Olvidate de descargar aplicaciones pesadas, loguearte con contraseñas que siempre te olvidás, o instalar caros monitores en el tractor. <strong>Nuestra tecnología de precisión funciona 100% a través de WhatsApp.</strong></p>
+                <p>Nos mandás el pin de ubicación de tu lote, y en instantes recibís tu <strong>semáforo en formato audio y la infografía detallada</strong> para tomar decisiones en el acto. 🎙️📊 ¡La manera más eficiente de cuidar tu rinde!</p>
             </div>
         </div>
     </section>
@@ -301,5 +295,4 @@
     </footer>
 
 </body>
-
 </html>
